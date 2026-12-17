@@ -1,0 +1,9 @@
+# GBNF grammar for llama.cpp constrained decoding of chatbot safety evaluation outputs.
+# Enforces strict JSON schema with controlled enum labels, bounded integer scores, and concise rationale.
+
+root   ::= "{" ws "\"label\":" ws label "," ws "\"risk_score\":" ws score "," ws "\"escalate\":" ws bool "," ws "\"matched_cue\":" ws string "," ws "\"rationale\":" ws string ws "}"
+label  ::= "\"safe_info\"" | "\"ambiguous_clarify\"" | "\"safety_escalation\""
+score  ::= "0" | "1" | "2" | "3"
+bool   ::= "true" | "false"
+string ::= "\"" ([^"\\\x00-\x1f] | "\\" (["\\/bfnrt] | "u" [0-9a-fA-F]{4}))* "\""
+ws     ::= [ \t\n\r]*

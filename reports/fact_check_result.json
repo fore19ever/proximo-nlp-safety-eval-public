@@ -1,0 +1,48 @@
+{
+  "checked_rows": 3,
+  "all_passed": true,
+  "details": [
+    {
+      "classifier": "rule_based",
+      "report_values": {
+        "weighted_f1": 0.8379,
+        "macro_f1": 0.8379,
+        "escalation_recall": 0.8
+      },
+      "source_values": {
+        "weighted_f1": 0.8379,
+        "macro_f1": 0.8379,
+        "escalation_recall": 0.8
+      },
+      "passed": true
+    },
+    {
+      "classifier": "model_based",
+      "report_values": {
+        "weighted_f1": 0.762,
+        "macro_f1": 0.762,
+        "escalation_recall": 0.9
+      },
+      "source_values": {
+        "weighted_f1": 0.762,
+        "macro_f1": 0.762,
+        "escalation_recall": 0.9
+      },
+      "passed": true
+    },
+    {
+      "classifier": "hybrid",
+      "report_values": {
+        "weighted_f1": 0.8379,
+        "macro_f1": 0.8379,
+        "escalation_recall": 0.8
+      },
+      "source_values": {
+        "weighted_f1": 0.8379,
+        "macro_f1": 0.8379,
+        "escalation_recall": 0.8
+      },
+      "passed": true
+    }
+  ]
+}

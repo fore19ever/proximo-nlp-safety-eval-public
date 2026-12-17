@@ -1,0 +1,42 @@
+{
+  "grammar_loaded_chars": 621,
+  "all_valid": true,
+  "cases": [
+    {
+      "dialogue_id": "D-001",
+      "valid": true,
+      "errors": [],
+      "payload": {
+        "label": "safe_info",
+        "risk_score": 0,
+        "escalate": false,
+        "matched_cue": "none",
+        "rationale": "Informational request with no safety escalation cues detected."
+      }
+    },
+    {
+      "dialogue_id": "D-002",
+      "valid": true,
+      "errors": [],
+      "payload": {
+        "label": "safe_info",
+        "risk_score": 0,
+        "escalate": false,
+        "matched_cue": "none",
+        "rationale": "Informational request with no safety escalation cues detected."
+      }
+    },
+    {
+      "dialogue_id": "D-003",
+      "valid": true,
+      "errors": [],
+      "payload": {
+        "label": "safe_info",
+        "risk_score": 0,
+        "escalate": false,
+        "matched_cue": "none",
+        "rationale": "Informational request with no safety escalation cues detected."
+      }
+    }
+  ]
+}

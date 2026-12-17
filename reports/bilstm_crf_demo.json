@@ -1,0 +1,32 @@
+{
+  "device": "cpu",
+  "epochs": 35,
+  "initial_avg_nll": 8.809,
+  "final_avg_nll": 0.0006,
+  "sample_tokens": [
+    "3700",
+    "ohara",
+    "st",
+    "pittsburgh",
+    "pa",
+    "15261"
+  ],
+  "predicted_tags": [
+    "B-NUM",
+    "B-ST",
+    "I-ST",
+    "B-CITY",
+    "B-STATE",
+    "B-ZIP"
+  ],
+  "gold_tags": [
+    "B-NUM",
+    "B-ST",
+    "I-ST",
+    "B-CITY",
+    "B-STATE",
+    "B-ZIP"
+  ],
+  "exact_match": true,
+  "viterbi_score": 49.0342
+}

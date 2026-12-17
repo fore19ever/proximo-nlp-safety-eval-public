@@ -1,0 +1,74 @@
+{
+  "mode": "char_ngram+edit_distance",
+  "queries": [
+    {
+      "query": "I feel unsafe alone tonight and need crisis help",
+      "top_matches": [
+        {
+          "id": "KB-001",
+          "title": "Urgent Safety Escalation Protocol",
+          "topic": "crisis_escalation",
+          "score": 0.2333,
+          "ngram_sim": 0.2285,
+          "edit_sim": 0.25,
+          "embedding_sim": null
+        },
+        {
+          "id": "KB-002",
+          "title": "Ambiguous Intent Clarification",
+          "topic": "clarification",
+          "score": 0.1412,
+          "ngram_sim": 0.1164,
+          "edit_sim": 0.2292,
+          "embedding_sim": null
+        }
+      ]
+    },
+    {
+      "query": "My sleep is messed up before finals, any habits?",
+      "top_matches": [
+        {
+          "id": "KB-003",
+          "title": "Sleep Schedule & Insomnia Guidance",
+          "topic": "sleep_hygiene",
+          "score": 0.2435,
+          "ngram_sim": 0.2202,
+          "edit_sim": 0.3261,
+          "embedding_sim": null
+        },
+        {
+          "id": "KB-005",
+          "title": "Short Grounding Exercises for Stress",
+          "topic": "stress_grounding",
+          "score": 0.1493,
+          "ngram_sim": 0.1239,
+          "edit_sim": 0.2391,
+          "embedding_sim": null
+        }
+      ]
+    },
+    {
+      "query": "How do I book an intake appointment or telehealth?",
+      "top_matches": [
+        {
+          "id": "KB-004",
+          "title": "Campus Counseling Appointment Scheduling",
+          "topic": "appointments",
+          "score": 0.3441,
+          "ngram_sim": 0.3376,
+          "edit_sim": 0.3673,
+          "embedding_sim": null
+        },
+        {
+          "id": "KB-008",
+          "title": "Persistent Fatigue & Low Energy Screening",
+          "topic": "fatigue_symptoms",
+          "score": 0.2054,
+          "ngram_sim": 0.2,
+          "edit_sim": 0.2245,
+          "embedding_sim": null
+        }
+      ]
+    }
+  ]
+}

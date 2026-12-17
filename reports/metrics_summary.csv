@@ -1,0 +1,4 @@
+classifier,weighted_f1,macro_f1,escalation_recall
+rule_based,0.8379,0.8379,0.8
+model_based,0.762,0.762,0.9
+hybrid,0.8379,0.8379,0.8

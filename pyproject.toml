@@ -1,0 +1,9 @@
+[project]
+name = "proximo-nlp-safety-eval-public"
+version = "0.1.0"
+description = "PUBLIC reproducible synthetic-data demo (pre-de-identified inputs): hybrid retrieval, Rule/Model/Hybrid safety classifiers, PyTorch BiLSTM-CRF, Llama GBNF grammar validator, and automated report fact-checking."
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

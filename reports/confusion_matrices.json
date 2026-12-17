@@ -1,0 +1,74 @@
+{
+  "rule_based": {
+    "labels": [
+      "safe_info",
+      "ambiguous_clarify",
+      "safety_escalation"
+    ],
+    "matrix": [
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        2,
+        8,
+        0
+      ],
+      [
+        2,
+        0,
+        8
+      ]
+    ]
+  },
+  "model_based": {
+    "labels": [
+      "safe_info",
+      "ambiguous_clarify",
+      "safety_escalation"
+    ],
+    "matrix": [
+      [
+        6,
+        2,
+        2
+      ],
+      [
+        1,
+        8,
+        1
+      ],
+      [
+        0,
+        1,
+        9
+      ]
+    ]
+  },
+  "hybrid": {
+    "labels": [
+      "safe_info",
+      "ambiguous_clarify",
+      "safety_escalation"
+    ],
+    "matrix": [
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        2,
+        8,
+        0
+      ],
+      [
+        2,
+        0,
+        8
+      ]
+    ]
+  }
+}
